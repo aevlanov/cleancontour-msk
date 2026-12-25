@@ -1,0 +1,1253 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Чистый Контур — профессиональный эко-клининг квартир в Москве | Фиксированная цена</title>
+  <meta name="description" content="Эко-уборка квартир и апартаментов в Москве по чек-листу из 64 пунктов. Гипоаллергенные средства, фиксированная смета до выезда, договор до 1 000 000 ₽ и оплата после приёмки." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://aevlanov.github.io/cleancontour-msk/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Чистый Контур — эко-клининг квартир и апартаментов в Москве" />
+  <meta property="og:description" content="64 пункта чек-листа, безопасные средства для детей и животных, фиксированная смета до выезда и оплата после приёмки." />
+  <meta property="og:locale" content="ru_RU" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231F3A3D'/%3E%3Cpath d='M20 34l8 8 16-20' fill='none' stroke='%23F4F6F5' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+
+  <!-- Yandex.Metrika counter (шаблон для подключения рабочего ID счётчика) -->
+  <script type="text/javascript">
+    window.YM_COUNTER_ID = 115677324; // Рабочий счётчик Яндекс.Метрики «Чистый Контур (ЛР2)»
+    function reachGoalSafe(goalName, params) {
+      if (window.YM_COUNTER_ID && typeof window.ym === 'function') {
+        window.ym(window.YM_COUNTER_ID, 'reachGoal', goalName, params || {});
+      } else {
+        window.__metrikaLog = window.__metrikaLog || [];
+        window.__metrikaLog.push({ goal: goalName, params: params || {}, ts: Date.now() });
+      }
+    }
+    if (window.YM_COUNTER_ID) {
+      (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) { if (document.scripts[j].src === r) { return; } }
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a);
+      })(window, document, 'script', 'https://mc.yandex.ru/metrika/tag.js', 'ym');
+      window.ym(window.YM_COUNTER_ID, 'init', {
+        clickmap: true,
+        trackLinks: true,
+        accurateTrackBounce: true,
+        webvisor: true
+      });
+    }
+  </script>
+  <noscript><div><img src="https://mc.yandex.ru/watch/115677324" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+  <!-- /Yandex.Metrika counter -->
+
+  <style>
+    :root {
+      --primary: #1F3A3D;
+      --primary-dark: #15282A;
+      --accent: #4A7C7E;
+      --accent-soft: #E8F0F0;
+      --text: #1C2426;
+      --muted: #526164;
+      --bg: #FFFFFF;
+      --surface: #F4F6F5;
+      --border: #DCE3E1;
+      --radius: 14px;
+      --shadow: 0 12px 32px rgba(28, 36, 38, 0.07);
+      --serif: Georgia, "Times New Roman", serif;
+      --sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: var(--sans);
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    img { max-width: 100%; height: auto; display: block; }
+    a { color: inherit; }
+
+    .container {
+      width: min(1160px, 100% - 32px);
+      margin: 0 auto;
+    }
+
+    /* Header */
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 70px;
+      padding: 8px 0;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      color: var(--primary);
+      white-space: nowrap;
+    }
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      background: var(--primary);
+      color: #fff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--serif);
+      font-size: 16px;
+      flex-shrink: 0;
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .nav a {
+      text-decoration: none;
+      transition: color 0.15s;
+    }
+    .nav a:hover { color: var(--primary); }
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+    .phone-link {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--primary);
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      border: 0;
+      border-radius: 10px;
+      padding: 12px 22px;
+      font-family: var(--sans);
+      font-size: 15px;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background 0.18s ease, transform 0.12s ease, border-color 0.18s ease;
+      white-space: nowrap;
+    }
+    .btn:active { transform: translateY(1px); }
+    .btn-primary {
+      background: var(--primary);
+      color: #FFFFFF;
+    }
+    .btn-primary:hover { background: var(--primary-dark); }
+    .btn-accent {
+      background: var(--accent);
+      color: #FFFFFF;
+    }
+    .btn-accent:hover { background: var(--primary); }
+    .btn-outline {
+      background: transparent;
+      color: var(--primary);
+      border: 1.5px solid var(--primary);
+    }
+    .btn-outline:hover { background: var(--accent-soft); }
+    .btn-sm { padding: 9px 16px; font-size: 14px; }
+
+    /* Hero */
+    .hero {
+      padding: 40px 0 56px;
+      background: linear-gradient(180deg, #F4F6F5 0%, #FFFFFF 100%);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 40px;
+      align-items: center;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 6px 12px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+    }
+    h1 {
+      font-family: var(--serif);
+      font-size: clamp(32px, 4vw, 48px);
+      line-height: 1.15;
+      color: var(--primary);
+      margin: 0 0 18px;
+      letter-spacing: -0.015em;
+    }
+    .hero-lead {
+      font-size: 17px;
+      color: var(--muted);
+      margin: 0 0 26px;
+      max-width: 540px;
+    }
+    .hero-ctas {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+    .hero-trust {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      padding-top: 22px;
+      border-top: 1px solid var(--border);
+    }
+    .trust-val {
+      font-family: var(--serif);
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--primary);
+    }
+    .trust-lbl {
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.35;
+    }
+    .hero-media {
+      position: relative;
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      background: var(--primary);
+      aspect-ratio: 16 / 10;
+    }
+    .hero-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .hero-caption {
+      position: absolute;
+      left: 16px;
+      right: 16px;
+      bottom: 16px;
+      background: rgba(25, 42, 45, 0.84);
+      backdrop-filter: blur(8px);
+      color: #F4F6F5;
+      padding: 12px 16px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 13px;
+    }
+    .hero-caption strong { font-size: 14px; display: block; }
+
+    /* Sections */
+    .section {
+      padding: 68px 0;
+    }
+    .section-surface {
+      background: var(--surface);
+    }
+    .section-head {
+      max-width: 680px;
+      margin-bottom: 36px;
+    }
+    h2 {
+      font-family: var(--serif);
+      font-size: clamp(26px, 3vw, 36px);
+      line-height: 1.2;
+      color: var(--primary);
+      margin: 0 0 10px;
+    }
+    .section-sub {
+      color: var(--muted);
+      font-size: 16px;
+      margin: 0;
+    }
+
+    /* Tariffs */
+    .cards-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 4px 18px rgba(28, 36, 38, 0.03);
+    }
+    .card-featured {
+      border-color: var(--accent);
+      box-shadow: var(--shadow);
+      position: relative;
+    }
+    .badge {
+      display: inline-block;
+      align-self: flex-start;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--primary);
+      margin-bottom: 12px;
+    }
+    .card h3 {
+      font-family: var(--serif);
+      font-size: 22px;
+      color: var(--primary);
+      margin: 0 0 6px;
+    }
+    .price {
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--text);
+      margin: 10px 0 14px;
+    }
+    .price span {
+      font-size: 14px;
+      font-weight: 400;
+      color: var(--muted);
+    }
+    .list {
+      margin: 0 0 22px;
+      padding-left: 18px;
+      color: var(--muted);
+      font-size: 14.5px;
+      flex: 1;
+    }
+    .list li { margin-bottom: 7px; }
+    .addons-bar {
+      margin-top: 22px;
+      padding: 18px 22px;
+      border-radius: var(--radius);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 16px;
+      font-size: 14.5px;
+    }
+    .addon-item strong { color: var(--primary); }
+
+    /* Calculator */
+    .calc-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 28px;
+      align-items: start;
+    }
+    .calc-panel, .calc-summary {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+      box-shadow: 0 6px 24px rgba(28, 36, 38, 0.04);
+    }
+    .field-label {
+      display: block;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--primary);
+      margin-bottom: 10px;
+    }
+    .segmented {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+    .seg-btn {
+      padding: 12px 10px;
+      border: 1.5px solid var(--border);
+      border-radius: 10px;
+      background: var(--surface);
+      color: var(--text);
+      font-family: var(--sans);
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      text-align: center;
+      transition: all 0.15s;
+    }
+    .seg-btn.active {
+      border-color: var(--primary);
+      background: var(--primary);
+      color: #FFFFFF;
+    }
+    .range-row {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+    .range-row input[type="range"] {
+      flex: 1;
+      accent-color: var(--primary);
+      cursor: pointer;
+    }
+    .area-badge {
+      min-width: 82px;
+      text-align: center;
+      padding: 8px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      font-weight: 700;
+      color: var(--primary);
+      background: var(--surface);
+    }
+    .checks-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+    .check-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 11px 12px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      font-size: 13.5px;
+      cursor: pointer;
+      user-select: none;
+    }
+    .check-item input { accent-color: var(--primary); width: 16px; height: 16px; margin-right: 6px; }
+    .check-left { display: flex; align-items: center; }
+    .check-price { color: var(--muted); font-weight: 600; white-space: nowrap; }
+    .calc-summary {
+      background: var(--primary);
+      color: #F4F6F5;
+      border-color: var(--primary);
+    }
+    .calc-summary .kicker {
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #B8CECD;
+      margin-bottom: 6px;
+    }
+    .calc-total {
+      font-family: var(--serif);
+      font-size: 40px;
+      font-weight: 700;
+      margin: 0 0 12px;
+      color: #FFFFFF;
+    }
+    .calc-breakdown {
+      list-style: none;
+      padding: 14px 0;
+      margin: 0 0 20px;
+      border-top: 1px solid rgba(255,255,255,0.16);
+      border-bottom: 1px solid rgba(255,255,255,0.16);
+      font-size: 14px;
+      color: #E2ECEB;
+    }
+    .calc-breakdown li {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 6px;
+    }
+    .btn-light {
+      background: #FFFFFF;
+      color: var(--primary);
+      width: 100%;
+    }
+    .btn-light:hover { background: var(--surface); }
+
+    /* Checklist */
+    .checklist-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 18px;
+    }
+    .zone-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+    }
+    .zone-count {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 6px;
+    }
+    .zone-card h3 {
+      font-family: var(--serif);
+      font-size: 19px;
+      color: var(--primary);
+      margin: 0 0 12px;
+    }
+    .zone-card ul {
+      margin: 0;
+      padding-left: 16px;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+    .zone-card li { margin-bottom: 6px; }
+    .note-box {
+      margin-top: 20px;
+      padding: 16px 20px;
+      border-left: 4px solid var(--accent);
+      background: var(--accent-soft);
+      border-radius: 0 10px 10px 0;
+      font-size: 14px;
+      color: var(--text);
+    }
+
+    /* Guarantees */
+    .cards-4 {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 18px;
+    }
+    .guarantee-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+    }
+    .g-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: var(--accent-soft);
+      color: var(--primary);
+      font-weight: 700;
+      margin-bottom: 12px;
+      font-size: 15px;
+    }
+    .guarantee-card h3 {
+      font-size: 17px;
+      margin: 0 0 8px;
+      color: var(--primary);
+    }
+    .guarantee-card p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    /* Steps */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 18px;
+    }
+    .step-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+    }
+    .step-num {
+      font-family: var(--serif);
+      font-size: 30px;
+      color: var(--accent);
+      line-height: 1;
+      margin-bottom: 10px;
+    }
+    .step-card h3 { margin: 0 0 8px; font-size: 17px; color: var(--primary); }
+    .step-card p { margin: 0; font-size: 14px; color: var(--muted); }
+
+    /* Reviews & FAQ */
+    .rf-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+    }
+    .review {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      margin-bottom: 14px;
+    }
+    .review-meta {
+      display: flex;
+      justify-content: space-between;
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+    .review p { margin: 0; font-size: 14.5px; }
+    details.faq-item {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 15px 18px;
+      margin-bottom: 10px;
+    }
+    details.faq-item summary {
+      font-weight: 600;
+      color: var(--primary);
+      cursor: pointer;
+      list-style: none;
+    }
+    details.faq-item p {
+      margin: 10px 0 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    /* Order / CTA */
+    .order-box {
+      background: var(--primary);
+      color: #F4F6F5;
+      border-radius: 20px;
+      padding: 40px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 36px;
+      align-items: center;
+    }
+    .order-box h2 { color: #FFFFFF; }
+    .order-box p { color: #D4E1E0; }
+    .contact-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 20px;
+    }
+    .btn-ghost-light {
+      background: rgba(255,255,255,0.12);
+      color: #FFFFFF;
+      border: 1px solid rgba(255,255,255,0.3);
+    }
+    .btn-ghost-light:hover { background: rgba(255,255,255,0.22); }
+    .order-form {
+      background: #FFFFFF;
+      color: var(--text);
+      padding: 26px;
+      border-radius: 14px;
+    }
+    .form-row { margin-bottom: 14px; }
+    .form-row label {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--primary);
+      margin-bottom: 5px;
+    }
+    .form-row input, .form-row textarea {
+      width: 100%;
+      padding: 11px 12px;
+      border: 1.5px solid var(--border);
+      border-radius: 9px;
+      font-family: var(--sans);
+      font-size: 14.5px;
+      color: var(--text);
+      background: #FFFFFF;
+    }
+    .form-row input:focus, .form-row textarea:focus {
+      outline: none;
+      border-color: var(--accent);
+    }
+    .form-status {
+      margin-top: 12px;
+      padding: 11px 14px;
+      border-radius: 9px;
+      background: #E7F4EE;
+      color: #164E35;
+      font-size: 14px;
+      font-weight: 500;
+      display: none;
+    }
+    .form-status.error {
+      background: #FCEAEA;
+      color: #842029;
+    }
+    .form-disclaimer {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 10px;
+      line-height: 1.4;
+    }
+
+    /* Footer */
+    .footer {
+      padding: 32px 0 42px;
+      border-top: 1px solid var(--border);
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 16px;
+      align-items: center;
+    }
+
+    /* Responsive */
+    @media (max-width: 980px) {
+      .nav { display: none; }
+      .hero-grid, .calc-grid, .rf-grid, .order-box { grid-template-columns: 1fr; }
+      .cards-3 { grid-template-columns: 1fr; }
+      .checklist-grid, .cards-4, .steps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 600px) {
+      .container { width: min(100% - 24px, 1160px); }
+      .header-inner { flex-wrap: wrap; padding: 10px 0; }
+      .phone-link { display: none; }
+      .hero { padding: 26px 0 38px; }
+      .hero-trust { grid-template-columns: 1fr; gap: 10px; }
+      .segmented, .checks-grid, .checklist-grid, .cards-4, .steps-grid { grid-template-columns: 1fr; }
+      .section { padding: 48px 0; }
+      .order-box { padding: 24px 18px; }
+      .hero-caption { position: static; border-radius: 0; }
+      .hero-media { aspect-ratio: auto; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark">ЧК</span>
+        <span>Чистый Контур</span>
+      </a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#tariffs">Тарифы</a>
+        <a href="#calculator">Калькулятор</a>
+        <a href="#checklist">Чек-лист</a>
+        <a href="#guarantees">Гарантии</a>
+        <a href="#reviews">Отзывы</a>
+      </nav>
+      <div class="header-actions">
+        <a id="header-phone-link" class="phone-link" href="tel:+74951234567">+7 (495) 123-45-67</a>
+        <a class="btn btn-primary btn-sm" href="#order">Рассчитать смету</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Блок 1: Первый экран -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Эко-клининг · Москва и до 15 км за МКАД</span>
+          <h1>Эко-уборка квартир по чек-листу из 64 пунктов</h1>
+          <p class="hero-lead">
+            Фиксируем смету до выезда бригады, используем гипоаллергенные средства без резкого запаха и принимаем оплату после вашей проверки. Материальная ответственность по договору — до 1 000 000 ₽.
+          </p>
+          <div class="hero-ctas">
+            <a class="btn btn-primary" href="#calculator">Рассчитать стоимость</a>
+            <a id="tg-hero-link" class="btn btn-outline" href="https://t.me/cleancontour_msk" target="_blank" rel="noopener">Оценка по фото в Telegram</a>
+          </div>
+          <div class="hero-trust">
+            <div>
+              <div class="trust-val">64 пункта</div>
+              <div class="trust-lbl">печатный чек-лист приёмки работ</div>
+            </div>
+            <div>
+              <div class="trust-val">1 000 000 ₽</div>
+              <div class="trust-lbl">материальная ответственность по договору</div>
+            </div>
+            <div>
+              <div class="trust-val">4,9 / 5</div>
+              <div class="trust-lbl">средняя оценка по 186 анкетам*</div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="./assets/hero.jpg" alt="Светлая современная квартира в Москве после эко-уборки Чистый Контур" width="1400" height="788" />
+          <div class="hero-caption">
+            <div>
+              <strong>Чистый Контур (CleanContour)</strong>
+              Бережный уход за домом и премиальными поверхностями
+            </div>
+            <span>Ежедневно 08:00–22:00</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Блок 2: Тарифы -->
+    <section id="tariffs" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Тарифы и прозрачное ценообразование</h2>
+          <p class="section-sub">
+            Итоговую сумму называем до старта работ и закрепляем в заявке: цена не меняется на месте, если объём работ совпадает с описанием. Инвентарь и эко-средства уже входят в тариф.
+          </p>
+        </div>
+        <div class="cards-3">
+          <article class="card">
+            <span class="badge">Для регулярного порядка</span>
+            <h3>Поддерживающая уборка</h3>
+            <div class="price">от 4 900 ₽ <span>/ квартира до 45 м²</span></div>
+            <ul class="list">
+              <li>Сухая и влажная уборка полов и плинтусов</li>
+              <li>Обеспыливание доступных поверхностей и техники</li>
+              <li>Очистка рабочей зоны кухни и сантехники</li>
+              <li>Длительность: 2,5–4 часа (1–2 клинера)</li>
+            </ul>
+            <a class="btn btn-outline" href="#calculator" data-preset="maintenance">Выбрать в калькуляторе</a>
+          </article>
+
+          <article class="card card-featured">
+            <span class="badge">Самый частый выбор</span>
+            <h3>Генеральная уборка</h3>
+            <div class="price">от 160 ₽/м² <span>/ по чек-листу из 64 пунктов</span></div>
+            <ul class="list">
+              <li>Глубокая уборка всех зон, фасадов и светильников</li>
+              <li>Обезжиривание фартука, плиты и вытяжки</li>
+              <li>Удаление известкового налёта и дезинфекция</li>
+              <li>Длительность: 5–8 часов (2–3 клинера)</li>
+            </ul>
+            <a class="btn btn-primary" href="#calculator" data-preset="general">Выбрать в калькуляторе</a>
+          </article>
+
+          <article class="card">
+            <span class="badge">Сложные задачи</span>
+            <h3>После ремонта</h3>
+            <div class="price">от 210 ₽/м² <span>/ строительная пыль и следы</span></div>
+            <ul class="list">
+              <li>Обеспыливание стен, потолков, розеток и ниш</li>
+              <li>Деликатное снятие следов затирки, краски и скотча</li>
+              <li>Промышленные пылесосы и пароочистители</li>
+              <li>Длительность: 6–10 часов (3–4 клинера)</li>
+            </ul>
+            <a class="btn btn-outline" href="#calculator" data-preset="post_renovation">Выбрать в калькуляторе</a>
+          </article>
+        </div>
+
+        <div class="addons-bar">
+          <div class="addon-item"><strong>Мытьё окон:</strong> от 750 ₽ / створка</div>
+          <div class="addon-item"><strong>Духовка внутри:</strong> 950 ₽</div>
+          <div class="addon-item"><strong>Холодильник внутри:</strong> 900 ₽</div>
+          <div class="addon-item"><strong>Химчистка дивана:</strong> от 3 200 ₽</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Интерактивный калькулятор -->
+    <section id="calculator" class="section section-surface">
+      <div class="container">
+        <div class="section-head">
+          <h2>Онлайн-калькулятор стоимости уборки</h2>
+          <p class="section-sub">
+            Укажите тип уборки, площадь квартиры и дополнительные опции — расчёт автоматически подставится в форму заявки.
+          </p>
+        </div>
+        <div class="calc-grid">
+          <div class="calc-panel">
+            <span class="field-label">1. Выберите тип уборки</span>
+            <div class="segmented" role="group" aria-label="Тип уборки">
+              <button type="button" class="seg-btn active" data-type="maintenance">Поддерживающая</button>
+              <button type="button" class="seg-btn" data-type="general">Генеральная</button>
+              <button type="button" class="seg-btn" data-type="post_renovation">После ремонта</button>
+            </div>
+
+            <label class="field-label" for="area-range">2. Площадь помещения</label>
+            <div class="range-row">
+              <input type="range" id="area-range" min="30" max="180" step="5" value="65" />
+              <div class="area-badge" id="area-value">65 м²</div>
+            </div>
+
+            <span class="field-label">3. Дополнительные опции</span>
+            <div class="checks-grid">
+              <label class="check-item">
+                <span class="check-left"><input type="checkbox" class="addon-check" data-label="Мытьё окон (4 створки)" value="3000" />Мытьё окон (4 ств.)</span>
+                <span class="check-price">+3 000 ₽</span>
+              </label>
+              <label class="check-item">
+                <span class="check-left"><input type="checkbox" class="addon-check" data-label="Духовка внутри" value="950" />Духовка внутри</span>
+                <span class="check-price">+950 ₽</span>
+              </label>
+              <label class="check-item">
+                <span class="check-left"><input type="checkbox" class="addon-check" data-label="Холодильник внутри" value="900" />Холодильник внутри</span>
+                <span class="check-price">+900 ₽</span>
+              </label>
+              <label class="check-item">
+                <span class="check-left"><input type="checkbox" class="addon-check" data-label="Химчистка дивана" value="3200" />Химчистка дивана</span>
+                <span class="check-price">+3 200 ₽</span>
+              </label>
+            </div>
+          </div>
+
+          <aside class="calc-summary" aria-live="polite">
+            <div class="kicker">Предварительная фиксированная смета</div>
+            <div class="calc-total" id="calc-total">6 900 ₽</div>
+            <ul class="calc-breakdown" id="calc-breakdown">
+              <li><span>Базовая уборка (65 м²)</span><span>6 900 ₽</span></li>
+              <li><span>Эко-средства и инвентарь</span><span>Включено</span></li>
+            </ul>
+            <button type="button" class="btn btn-light" id="apply-calc-btn">Закрепить цену и оформить заявку</button>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Блок 3: Чек-лист 64 пункта -->
+    <section id="checklist" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Чек-лист уборки из 64 пунктов</h2>
+          <p class="section-sub">
+            Бригада работает по печатному чек-листу и проверяет каждую зону перед сдачей квартиры заказчику.
+          </p>
+        </div>
+        <div class="checklist-grid">
+          <div class="zone-card">
+            <div class="zone-count">18 пунктов</div>
+            <h3>Жилые комнаты</h3>
+            <ul>
+              <li>Обеспыливание мебели, полок и подоконников</li>
+              <li>Чистка зеркал и стеклянных вставок</li>
+              <li>Сухая и влажная уборка полов и плинтусов</li>
+              <li>Протирка выключателей, ручек и светильников</li>
+            </ul>
+          </div>
+          <div class="zone-card">
+            <div class="zone-count">18 пунктов</div>
+            <h3>Кухня</h3>
+            <ul>
+              <li>Обезжиривание фартука, столешницы и плиты</li>
+              <li>Протирка наружных фасадов и вытяжки</li>
+              <li>Очистка раковины, смесителя и техники снаружи</li>
+              <li>Вынос мусора и замена пакета</li>
+            </ul>
+          </div>
+          <div class="zone-card">
+            <div class="zone-count">16 пунктов</div>
+            <h3>Санузел и ванная</h3>
+            <ul>
+              <li>Удаление известкового налёта и мыльных разводов</li>
+              <li>Дезинфекция сантехники и душевой кабины</li>
+              <li>Мойка плитки, зеркал и хромированных деталей</li>
+              <li>Протирка полотенцесушителя и полок</li>
+            </ul>
+          </div>
+          <div class="zone-card">
+            <div class="zone-count">12 пунктов</div>
+            <h3>Прихожая и коридор</h3>
+            <ul>
+              <li>Обеспыливание входной двери и обувницы</li>
+              <li>Чистка ростовых зеркал без разводов</li>
+              <li>Влажная уборка пола и плинтусов</li>
+              <li>Аккуратная расстановка обуви и аксессуаров</li>
+            </ul>
+          </div>
+        </div>
+        <div class="note-box">
+          <strong>Честный подход к сложным загрязнениям:</strong> для паркета, натурального камня и матовых фасадов подбираем щадящие pH-нейтральные составы. Застарелые въевшиеся пятна оцениваем перед стартом: если риск повредить покрытие выше пользы, предупреждаем заранее.
+        </div>
+      </div>
+    </section>
+
+    <!-- Блок 4: Гарантии и эко-средства -->
+    <section id="guarantees" class="section section-surface">
+      <div class="container">
+        <div class="section-head">
+          <h2>Гарантии и сертифицированные эко-средства</h2>
+          <p class="section-sub">
+            Составы не оставляют липкой плёнки и резкой отдушки — безопасны для квартир с детьми, аллергиками и домашними животными.
+          </p>
+        </div>
+        <div class="cards-4">
+          <div class="guarantee-card">
+            <div class="g-num">01</div>
+            <h3>Synergetic, Kiehl, Ecover</h3>
+            <p>Используем проверенные гипоаллергенные линейки с сертификатами безопасности и нейтральным ароматом.</p>
+          </div>
+          <div class="guarantee-card">
+            <div class="g-num">02</div>
+            <h3>Цветовая кодировка</h3>
+            <p>Отдельные микрофибровые салфетки для кухни, жилых зон и санузлов исключают перекрёстный перенос загрязнений.</p>
+          </div>
+          <div class="guarantee-card">
+            <div class="g-num">03</div>
+            <h3>Договор до 1 000 000 ₽</h3>
+            <p>Материальная ответственность за сохранность покрытий, мебели и бытовой техники зафиксирована в договоре.</p>
+          </div>
+          <div class="guarantee-card">
+            <div class="g-num">04</div>
+            <h3>Исправим за 24 часа</h3>
+            <p>Если вы заметите недочёт в течение суток после уборки, бригада вернётся и устранит его бесплатно.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Блок 5: Как проходит уборка -->
+    <section id="steps" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Как проходит уборка — 4 простых шага</h2>
+          <p class="section-sub">
+            Выезжаем по Москве в пределах МКАД и в районы до 15 км за МКАД. Плановая запись — на удобное утро или вечер.
+          </p>
+        </div>
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-num">01</div>
+            <h3>Заявка или фото</h3>
+            <p>Выберите тип уборки и площадь в калькуляторе или отправьте пару фото в Telegram.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">02</div>
+            <h3>Фиксированная смета</h3>
+            <p>Менеджер за 15 минут уточняет детали, подтверждает итоговую цену и удобный слот.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">03</div>
+            <h3>Работа бригады</h3>
+            <p>Приезжают 2–3 клинера с техникой, стремянкой и расходниками. Можно оставить ключи.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">04</div>
+            <h3>Приёмка и оплата</h3>
+            <p>Вместе проходим по чек-листу из 64 пунктов. Оплата картой, переводом или по счёту.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Блок 6: Отзывы и FAQ -->
+    <section id="reviews" class="section section-surface">
+      <div class="container">
+        <div class="section-head">
+          <h2>Отзывы клиентов и частые вопросы</h2>
+          <p class="section-sub">
+            *Учебный проект: отзывы и статистика анкетирования (4,9 из 5 по 186 анкетам) приведены для демонстрации структуры лендинга.
+          </p>
+        </div>
+        <div class="rf-grid">
+          <div>
+            <article class="review">
+              <div class="review-meta"><strong>Анна К., ЖК «ЗИЛАРТ»</strong><span>Генеральная · 78 м²</span></div>
+              <p>«Заказывали после переезда с двумя детьми. Приехали вовремя со своей стремянкой, без запаха хлора. Прошли вместе по чек-листу — цена совпала с расчётом до рубля».</p>
+            </article>
+            <article class="review">
+              <div class="review-meta"><strong>Дмитрий В., Пресненский район</strong><span>После ремонта · 64 м²</span></div>
+              <p>«Убрали строительную пыль с розеток, ниш и панорамных окон. Заранее предупредили о сложном участке затирки на керамограните, ничего не поцарапали».</p>
+            </article>
+            <article class="review">
+              <div class="review-meta"><strong>Мария С., Хамовники</strong><span>Поддерживающая · 52 м²</span></div>
+              <p>«Очень спокойно, что можно уйти в офис и принять квартиру вечером. Пылесосы тихие, матовые фасады кухни оттёрли без разводов».</p>
+            </article>
+          </div>
+          <div>
+            <details class="faq-item" open>
+              <summary>Нужно ли мне оставаться дома во время уборки?</summary>
+              <p>Не обязательно. Вы можете встретить бригаду, передать ключи и вернуться к завершению работ — менеджер предупредит за 40 минут до окончания.</p>
+            </details>
+            <details class="faq-item">
+              <summary>Безопасны ли средства для детей, аллергиков и котов?</summary>
+              <p>Да. Используем сертифицированные гипоаллергенные линейки Synergetic, Kiehl и Ecover без хлора и резкой отдушки.</p>
+            </details>
+            <details class="faq-item">
+              <summary>Может ли цена измениться после приезда клинеров?</summary>
+              <p>Нет, если площадь и перечень работ совпадают с заявкой. При необходимости дополнительных услуг стоимость согласовывается до начала работ.</p>
+            </details>
+            <details class="faq-item">
+              <summary>Возможен ли выезд в день обращения?</summary>
+              <p>При наличии свободной бригады — да. Для гарантированного выбора удобного окна рекомендуем бронировать за 1–2 дня.</p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Блок 7: Финальный CTA и форма -->
+    <section id="order" class="section">
+      <div class="container">
+        <div class="order-box">
+          <div>
+            <h2>Рассчитайте смету и выберите удобное время</h2>
+            <p>
+              Отвечаем в чате и по телефону ежедневно с 08:00 до 22:00. Пришлите пару фото комнаты в Telegram — менеджер подготовит смету и предложит ближайшие свободные окна.
+            </p>
+            <div class="contact-links">
+              <a id="phone-link" class="btn btn-light" style="width:auto" href="tel:+74951234567">+7 (495) 123-45-67</a>
+              <a id="tg-link" class="btn btn-ghost-light" href="https://t.me/cleancontour_msk" target="_blank" rel="noopener">Telegram @cleancontour_msk</a>
+            </div>
+          </div>
+
+          <form id="order-form" class="order-form" novalidate>
+            <div class="form-row">
+              <label for="client-name">Ваше имя</label>
+              <input id="client-name" name="name" type="text" placeholder="Например, Анна" required />
+            </div>
+            <div class="form-row">
+              <label for="client-phone">Телефон для связи</label>
+              <input id="client-phone" name="phone" type="tel" placeholder="+7 (___) ___-__-__" required />
+            </div>
+            <div class="form-row">
+              <label for="client-comment">Детали заказа (из калькулятора)</label>
+              <textarea id="client-comment" name="comment" rows="3" placeholder="Тип уборки, площадь, пожелания"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%">Отправить заявку на расчёт</button>
+            <div id="form-status" class="form-status" role="status"></div>
+            <div class="form-disclaimer">
+              Учебный лендинг «Чистый Контур» (вариант № 8). Форма работает локально в демонстрационном режиме и не отправляет персональные данные на внешние серверы.
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div><strong>«Чистый Контур» (CleanContour)</strong> — эко-клининг в Москве. Учебный проект РГУ им. А.Н. Косыгина, 2026.</div>
+      <div>Палитра: #1F3A3D · #4A7C7E · #1C2426 · #F4F6F5</div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const TYPE_META = {
+        maintenance: { label: "Поддерживающая уборка", minPrice: 4900, rate: 106 },
+        general: { label: "Генеральная уборка", minPrice: 7200, rate: 160 },
+        post_renovation: { label: "Уборка после ремонта", minPrice: 9500, rate: 210 }
+      };
+
+      let currentType = "maintenance";
+      const areaRange = document.getElementById("area-range");
+      const areaValue = document.getElementById("area-value");
+      const totalEl = document.getElementById("calc-total");
+      const breakdownEl = document.getElementById("calc-breakdown");
+      const commentEl = document.getElementById("client-comment");
+      const segButtons = Array.from(document.querySelectorAll(".seg-btn"));
+      const addonChecks = Array.from(document.querySelectorAll(".addon-check"));
+
+      function fmtRub(n) {
+        return n.toString().replace(/\B(?=(\d{3})+(?!\d))/g, " ") + " ₽";
+      }
+
+      function computeEstimate() {
+        const meta = TYPE_META[currentType];
+        const area = parseInt(areaRange.value, 10) || 45;
+        const base = Math.max(meta.minPrice, Math.round((area * meta.rate) / 100) * 100);
+        const addons = [];
+        let addonsSum = 0;
+
+        addonChecks.forEach((chk) => {
+          if (chk.checked) {
+            const val = parseInt(chk.value, 10) || 0;
+            addonsSum += val;
+            addons.push({ label: chk.dataset.label, val });
+          }
+        });
+
+        const total = base + addonsSum;
+        areaValue.textContent = area + " м²";
+        totalEl.textContent = fmtRub(total);
+
+        const items = [
+          `<li><span>${meta.label} (${area} м²)</span><span>${fmtRub(base)}</span></li>`,
+          ...addons.map((a) => `<li><span>${a.label}</span><span>${fmtRub(a.val)}</span></li>`),
+          `<li><span>Эко-средства и инвентарь</span><span>Включено</span></li>`
+        ];
+        breakdownEl.innerHTML = items.join("");
+
+        return { meta, area, base, addons, total };
+      }
+
+      function setType(type) {
+        if (!TYPE_META[type]) return;
+        currentType = type;
+        segButtons.forEach((b) => b.classList.toggle("active", b.dataset.type === type));
+        computeEstimate();
+      }
+
+      segButtons.forEach((btn) => {
+        btn.addEventListener("click", () => setType(btn.dataset.type));
+      });
+      areaRange.addEventListener("input", computeEstimate);
+      addonChecks.forEach((chk) => chk.addEventListener("change", computeEstimate));
+
+      document.querySelectorAll("[data-preset]").forEach((link) => {
+        link.addEventListener("click", () => setType(link.dataset.preset));
+      });
+
+      document.getElementById("apply-calc-btn").addEventListener("click", () => {
+        const est = computeEstimate();
+        const addonText = est.addons.length ? "; опции: " + est.addons.map((a) => a.label).join(", ") : "";
+        commentEl.value = `${est.meta.label}, ${est.area} м²${addonText}. Предварительная смета: ${fmtRub(est.total)}.`;
+        reachGoalSafe("calc_apply", { type: currentType, area: est.area, total: est.total });
+        document.getElementById("order").scrollIntoView({ behavior: "smooth" });
+        document.getElementById("client-name").focus({ preventScroll: true });
+      });
+
+      // Цели Метрики для ЛР № 3
+      ["phone-link", "header-phone-link"].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) el.addEventListener("click", () => reachGoalSafe("click_phone"));
+      });
+      ["tg-link", "tg-hero-link"].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) el.addEventListener("click", () => reachGoalSafe("click_messenger", { channel: "telegram" }));
+      });
+
+      // Обработка формы заявки
+      const form = document.getElementById("order-form");
+      const status = document.getElementById("form-status");
+      form.addEventListener("submit", (e) => {
+        e.preventDefault();
+        const name = document.getElementById("client-name").value.trim();
+        const phone = document.getElementById("client-phone").value.trim();
+        status.style.display = "block";
+        if (!name || phone.replace(/\D/g, "").length < 10) {
+          status.className = "form-status error";
+          status.textContent = "Пожалуйста, укажите имя и корректный номер телефона (не менее 10 цифр).";
+          return;
+        }
+        status.className = "form-status";
+        status.textContent = `Заявка принята (демо-режим): ${name}, мы свяжемся по номеру ${phone} в течение 15 минут.`;
+        reachGoalSafe("submit_order_form");
+        form.reset();
+      });
+
+      computeEstimate();
+    })();
+  </script>
+</body>
+</html>
